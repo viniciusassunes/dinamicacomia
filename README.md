@@ -1,17 +1,21 @@
-# Com quem você se parece? Segundo a Inteligência Artificial
+LEIA-ME
 
-Apresentação da Dinâmica Sérgio Dias, em HTML estático (sem dependências, funciona offline).
+Todos os arquivos estão no tamanho do telão: painel de 4,5 x 3 m, resolução 1152 x 768 px (proporção 3:2).
+Funcionam sem internet.
 
-## Como publicar no GitHub Pages
-1. Crie um repositório (pode ser privado, se o seu plano permitir Pages privado; senão, público).
-2. Envie **todo o conteúdo desta pasta** para a raiz do repositório: `index.html`, `img/`, `fonts/`, `.nojekyll` e este `README.md`.
-   Pelo site: "Add file" > "Upload files" e arraste os arquivos e as pastas.
-3. Vá em **Settings > Pages**. Em "Build and deployment", escolha **Deploy from a branch**, branch **main**, pasta **/ (root)** e salve.
-4. Em 1 ou 2 minutos o link aparece no topo dessa página, no formato `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`.
+Versão online (se tiver internet): https://viniciusassunes.github.io/dinamicacomia/
+É a mesma apresentação do HTML. Abra no Chrome ou no Edge e aperte F11.
 
-## Como usar
-- 1 clique avança, 2 cliques rápidos voltam (ou setas do teclado / passador de slides).
-- F = tela cheia. Recarregar a página volta tudo para a capa.
-- Feito para o telão de 1152 x 768 px (3:2); em outras telas fica centralizado, com o mesmo fundo.
+1. Use o HTML (pasta 1).
+   Abra a pasta "apresentacao" e dê dois cliques em "index.html" (no Chrome ou no Edge).
+   Aperte F11 para tela cheia. Passe os slides com clique ou com a seta.
 
-Atenção: as fotos são de colaboradores. Se o repositório for público, qualquer pessoa com o link consegue ver.
+2. Se o HTML não abrir, use o PowerPoint (pasta 2).
+   Abra "Com quem se parece.pptx" e aperte F5. Os vídeos tocam sozinhos.
+   Se os vídeos não tocarem, abra "Com quem se parece - SEM VIDEO.pptx" e aperte F5.
+
+3. Se o PowerPoint também não abrir, use o PDF (pasta 3).
+   Abra o PDF em tela cheia e passe com a seta.
+
+Pastas 4 e 5: as mesmas telas em imagens (JPG) e em vídeos (MP4), uma por slide, na ordem.
+Servem para quem usa outro programa no telão.
